@@ -1,0 +1,267 @@
+motor|1|44.99|1yYFkfq|916136-MLB116060671527_082026|Filtro de combustível|Filtro Diesel Hilux Sw4 2.5 3.0 L200 Triton 3.2 2.4 Mann
+motor|2|1230|2UN6v9t|670343-MLB108500017313_032026|Filtro de combustível|Kit Filtro Diesel Separador Agua Completo Triton L200 3.2
+motor|3|48.74|1f4gqke|833181-MLB112455260941_052026|Filtro de combustível|Sensor Filtro Combustível Diesel L200 Triton
+motor|4|135.37|1e3aXFn|982264-MLB119865876125_102026|Filtro de combustível|Filtro De Combustível Pajero Sport L200 Triton 3.2 Diesel
+motor|5|92.1|1nL9aSE|856613-MLB117131921085_092026|Filtro de óleo|Filtro De Óleo L200 Triton/ Dakar/ Pajero Full 3.2 Diesel
+motor|6|98|2EcQDAM|682181-MLB114071502678_072026|Filtro de óleo|Filtro Oleo Pajero 2.5 2.8 Full 3.2 L200 Triton 3.2 W9069
+motor|7|67.62|22FWAuu|673669-MLB114604612973_072026|Filtro de óleo|Filtro Óleo L200 Triton 3.2 Diesel 2009 2010 2011 2012 2013
+motor|8|74.9|15hfye2|635599-MLB117420035649_092026|Filtro de óleo|Filtro Oleo Motor L200 Triton 08/16 Me013307
+motor|9|102.34|2Pyau5x|949105-MLB116317834288_092026|Filtro de óleo|Filtro De Óleo Do Motor Mitsubishi L200 Triton 3.2 Diesel
+motor|10|58.86|1s2bfBB|758210-MLB111185804347_052026|Filtro de ar|Filtro De Ar L200 Triton 2.4 3.2 Diesel 2010 2011 2012 2013
+motor|11|59.91|1iEGmCs|775270-MLB121107572494_122026|Filtro de ar|Filtro Ar Condicionado L200 Triton 3.2 2010 2011 2012 2013
+motor|12|47.9|281PVSz|977835-MLB90178034552_082025|Filtro de ar|Filtro Ar Motor L200 Triton Pajero Dakar
+motor|13|51.82|2wGFzrP|890861-MLB113931197802_072026|Filtro de ar|Filtro Ar Mitsubishi L200 Triton 3.2 Tdi Turbo Diesel 2012+
+motor|14|2735|13W69pX|615043-MLB108967463502_032026|Bico injetor|Bico Injetor Mitsubishi Diesel L200 3.2 2011 A 2019 Original
+motor|15|4713|2r4qWKb|851728-MLB116270455180_092026|Bico injetor|Kit 4 Bico Injetor L200 Triton Pajero 3.2 2007 2008 A 2012
+motor|16|1525|1Q3WZBn|771603-MLB74568699762_022024|Bico injetor|Bico Injetor L200 Triton 3.2 2012 2013 2014 Original Denso
+motor|17|4517|1kNT8jE|842086-MLB92842085613_092025|Bico injetor|Kit 4 Bico Injetor L200 Triton Pajero 3.2 2007 2008 A 2012
+motor|18|2799|1N257Je|880133-MLB107319401656_032026|Bomba de alta pressão|Bomba Alta Pressão Original L200 Triton 3.2 2008 A 2017
+motor|19|2799|2bUngur|661670-MLB119037740369_102026|Bomba de alta pressão|Bomba Alta Pressão Original L200 Triton 3.2 2008 A 2017
+motor|20|2500|2quwtS3|980074-MLB78194796133_082024|Bomba de alta pressão|Bomba De Alta Pressão L200 Triton Pajero 3.2 294000-0662
+motor|21|2453|2AWKnXp|880880-MLB107447414290_032026|Bomba de alta pressão|Bomba De Alta Pressão Mitsubishi L200 Triton 3.2 2009
+motor|22|2224|2ymcCFe|915839-MLB113858846947_062026|Bomba de alta pressão|Bomba Alta Pressão Mitsubishi L200 Triton 2015 1460a052
+motor|23|1599|1n9stoS|617914-MLB117425427517_092026|Bomba de alta pressão|Bomba Alta Pressão Mitsubishi L200 Triton 3.2 2008 2016
+motor|24|1549|2hJZuJt|711666-MLB115953172630_092026|Bomba de alta pressão|Bomba Alta Pressão Mitsubishi L200 Triton 3.2 2008 2016
+motor|25|2699|2pE6G6J|608828-MLB116197253607_082026|Bomba de alta pressão|Bomba Alta Pressão L200 Triton 3.2 2008 A 2011
+motor|26|1353|1YSQMgG|956536-MLB99012728294_112025|Turbina|Turbina Para Mitsubishi L200 Triton 3.2 16v 2007 Até 2016
+motor|27|2099|1Wx7egA|690814-MLB118502459143_092026|Turbina|Turbina Original Delphi L200 Triton Pajero Dakar 3.2 Hnx375
+motor|28|2216|1b8azHj|822879-MLB85498434979_052025|Turbina|Turbina Motor L200 Triton 2.4 Vt10 2016 2019 2021
+motor|29|1623|2vycQmB|758967-MLB115638401738_092026|Turbina|Turbina L200 Triton / Pajero Dakar 3.2 Motor 4m41 Mahle
+motor|30|1730|188vMWu|832057-MLB99035722356_112025|Turbina|Turbina Mitsubishi L200 Triton Pajero Full Dakar 3.2 4m41
+motor|31|724.28|1HUPqED|617988-MLB118796182100_102026|Válvula EGR|Válvula Egr L200 Triton Pajero Dakar 3.2 Diesel 1582a037
+motor|32|646.56|1Ugd5mJ|878859-MLB96309029848_102025|Válvula EGR|Valvula Egr L200 Triton Pajero 3.2 Diesel De 2008 Ate 2016
+motor|33|869|1M1Xg3C|665044-MLB72418058712_102023|Válvula EGR|Válvula Egr L200 Triton Pajero Full Dakar 3.2 Turbo Diesel
+motor|34|995|2ZNsr2e|797660-MLB49051464420_022022|Válvula EGR|Valvula Egr L200 Triton Pajero 3.2 Diesel 2008/2015
+motor|35|614.19|2rVVubf|630319-MLB93680713151_092025|Válvula EGR|Valvula Egr Para L200 Triton Pajero 3.2 Diesel 1582a037
+motor|36|1259|1LjbzXx|699478-MLB95303592698_102025|Válvula EGR|Egr Da Triton 2.4 2016 Á 2024 Diesel
+motor|37|630.5|1itPHea|619742-MLB118716962249_102026|Válvula EGR|Válvula Egr Mitsubishi L200 Triton Dakar 3.2 Diesel 07-16
+motor|38|78.99|2H3Zeek|852396-MLB51799819497_102022|Corrente/correia e tensores|Guia Superior Corrente Distribuição L200 Triton 3.2 07 A 18
+motor|39|78.99|1D6cwyx|681464-MLB51799818091_102022|Corrente/correia e tensores|Guia Superior Corrente Comando Distribuição L200 Triton 3.2
+motor|40|145.99|33MMb3C|880232-MLB117648082533_092026|Corrente/correia e tensores|Par Guia Corrente Comando L200 Triton 3.2 4m41 Sup/infe
+motor|41|104.5|11UFy9k|629752-MLB112913007686_072026|Corrente/correia e tensores|Guia Superior Corrente Comando L200 Triton 3.2 Dakar 3.2
+motor|42|169.99|2LupsUh|853321-MLB89574098232_082025|Corrente/correia e tensores|Guia Inferior E Superior Corrente Comando L200 Triton 3.2 D
+motor|43|84.99|29sn1YR|952356-MLB113631339504_072026|Corrente/correia e tensores|Guia Superior Corrente Comando L200 Triton 3.2 Dakar 3.2
+motor|44|288.41|1a7eUWo|840951-MLB108803948561_032026|Corrente/correia e tensores|Calha Guia Sup Corrente Distr L200 Triton 3.2 Diesel 2008-16
+motor|45|149.99|1CoRGej|854973-MLB114428971340_082026|Corrente/correia e tensores|Guia Inferior E Superior Corrente Comando L200 Triton 3.2 D
+motor|46|227.9|2tsJ3dW|758348-MLB110800774137_042026|Junta da tampa de válvulas|Vedação Parafusos Tampa Válvulas Pajero Full Triton L200 3.2
+motor|47|181.14|1rTWwPz|687032-MLB91283433219_082025|Junta da tampa de válvulas|Junta Tampa Válvula P/mitsubishi L200 Triton 3.2 2008 A 2017
+motor|48|295.69|1HFm11F|663279-MLB92887299491_092025|Junta da tampa de válvulas|Jogo Junta Cabeçote L200 Triton 3.2 16v 2008/2016 Fibra
+motor|49|127.3|2NeZZgv|981449-MLB116983150823_082026|Junta da tampa de válvulas|Junta Tampa Válvula Mitsubishi L200 Triton 3.2 16v Diesel Motor 4m41t Ano 2008 Com Retentores Dos Bicos Injetores
+motor|50|128.99|161Johs|790470-MLB53701834070_022023|Junta da tampa de válvulas|Kit Junta Tampa Válvula Mitsubishi L200 Triton 3.2 16v 4m41
+motor|51|267.75|2Ysp5zp|922155-MLB108362565153_032026|Bomba d'água|Bomba Dagua Mitsubishi L200 Triton 3.2 16v 2008 Em Diante
+motor|52|429.9|2DGdwsG|986107-MLB96387195811_102025|Bomba d'água|Bomba Dagua L200 Triton Pajero 2.8 / 3.2 16v 20.354 Schadeck
+motor|53|215.99|2WPYneK|851265-MLB114333037629_072026|Bomba d'água|Bomba D'agua L200 Triton Pajero Full Dakar Diesel 3.2
+motor|54|250.86|1dUgGXz|951702-MLB83704608157_042025|Bomba d'água|Bomba Dagua L200 Triton Pajero 3.2 4m41 Eixo 18mm
+motor|55|712.64|2Hi2nNa|660788-MLB114544907985_072026|Radiador|Radiador L200 3.2 16v Diesel 2007 A 2016 Triton
+motor|56|1099|1gWgXGZ|929381-MLB104139849762_012026|Radiador|Radiador L200 Triton 3.2 2013 2014 2015 2016 2017 2018
+motor|57|750|1QERcKy|668837-MLB111400096107_052026|Alternador|Alternador S/bomba Vácuo Para Mitsubishi L200 Triton 3.2 16v
+motor|58|750.25|129noiL|603955-MLB110463668632_052026|Alternador|Alternador Mitsubishi L200 Triton Pajero Full 3.2 16v 4m41
+motor|59|759.99|1ti23ZA|958348-MLB82401334349_022025|Alternador|Alternador S/bomba Vácuo Mitsubishi L200 Triton 3.2 16v
+transmissao|1|1839|1ae3Xq9|943549-MLB97332736740_112025|Kit embreagem|Kit Embreagem L200 Triton 3.2 2013 2014 2015 2016 2017 Luk
+transmissao|2|1789|2WbVsHz|632198-MLB96577488319_102025|Kit embreagem|Kit Embreagem L200 Triton 3.2 2007 2008 2009 2010 2011 2012
+transmissao|3|1438|297fNqz|804564-MLB114711956995_072026|Kit embreagem|Kit Embreagem Mitsubishi L200 Triton Pajero Dakar 3.2 Diesel
+transmissao|4|99.99|1kG8Msr|674617-MLB117537363137_092026|Cruzeta do cardã|Cruzeta Do Cardan Traseiro L200 Triton 2007 A 2016 30x101
+transmissao|5|290|2Dgy2Pq|781503-MLB86227036257_062025|Cruzeta do cardã|Kit 3 Cruzetas Cardan Traseiro L200 Triton Pajero 2007 2016
+transmissao|6|391.02|1AUB9hS|860734-MLB83714023713_042025|Cruzeta do cardã|Articulação Coluna Direção Inferior L200 Triton 2007 A 2018
+transmissao|7|384.3|2aniQvP|867774-MLB118723796412_102026|Cruzeta do cardã|Articulação Inferior Coluna Direção Para L200 Triton 07 A 18
+transmissao|8|261.8|1Rqk6nD|681269-MLB85364415845_052025|Junta homocinética e semieixo|Homocinética Roda L200 Triton 2008 2009 2010 2011 2012 A 16
+transmissao|9|319.24|1Zemi88|630804-MLB89060086715_072025|Junta homocinética e semieixo|Tulipa Câmbio Esquerda L200 Triton 2008 2009 2010 2011 A 16
+transmissao|10|279.29|2Cva91T|680847-MLB90141711379_082025|Junta homocinética e semieixo|Tulipa L200 Triton 3.2 2008 A 2018 Direito 33 Dentes Vt5115
+transmissao|11|594.36|2L7pjkW|985946-MLB116705160783_082026|Junta homocinética e semieixo|Par Junta Deslizante L200 Triton 3.2 2008/2018 Motor 3.2
+transmissao|12|97.89|1zxhxBD|702504-MLB117190193638_102026|Coifa da homocinética|Par Coifa Caixa Direção Setor Pajero Full Dakar L200 Triton
+transmissao|13|105|1NUDpMF|893430-MLB32346245206_092019|Coifa da homocinética|Coifa Homocinética Int/ext Mitsubishi L200 Triton 2007 A2014
+transmissao|14|21.37|1VsxiZp|942197-MLB122955755883_122026|Coifa da homocinética|Coifa Guarda Pó Axial Caixa Direção L200 Triton Pajero Dakar
+transmissao|15|30.69|238XniW|797425-MLB114747928458_082026|Coifa da homocinética|Par 2 Coifa Caixa Direção Guarda Pó L200 Triton Pajero Dakar
+transmissao|16|17.96|2tecybX|859128-MLB114739766804_082026|Coifa da homocinética|Coifa Guarda Pó Axial Caixa Direção L200 Triton Pajero Dakar
+transmissao|17|144.5|2mogbWX|775413-MLB43894855060_102020|Coifa da homocinética|Kit Coifa Homocinética 1 Lado Roda 1 Cambio L200 Triton Sabó
+transmissao|18|609|2pQXbPn|793574-MLB48345815144_112021|Rolamento e cubo de roda|Roda Livre Avm 443 Original (jg) L200 Pajero Galloper Triton
+transmissao|19|624|2pr4rYY|977950-MLB89732131626_082025|Rolamento e cubo de roda|Cubo De Roda Dianteiro L200 Triton Pajero Dakar Cofap
+transmissao|20|653|2soBRZk|962883-MLB49461363933_032022|Rolamento e cubo de roda|Roda Livre Avm 443hp Reforç.(jg) L200 Pajero Galloper Triton
+transmissao|21|336.29|2RCzBx4|887768-MLB111830962618_062026|Rolamento e cubo de roda|Cubo Dianteiro Com Rolamento L200 Triton 2007 A 2016
+transmissao|22|561.83|1Z1PyeY|717910-MLB113448003381_062026|Rolamento e cubo de roda|Cubo Roda Dianteiro L200 Triton 4x4 2007 2008 2009 Ate 2018
+transmissao|23|449.9|32wwgHC|729577-MLB90368500023_082025|Rolamento e cubo de roda|Cubo Roda Dianteiro Mitsubishi L200 Triton Com Abs 2007/...
+transmissao|24|739|1P8V7Yw|948168-MLB117997856539_092026|Rolamento e cubo de roda|Roda Livre Avm 743xp Super Reforç (o Par) L200 Pajero Triton
+transmissao|25|145.19|2yLT35y|657875-MLB68818643331_032023|Óleo e filtro do câmbio|Filtro Cambio Automatico Pajero Full Tr4 L200 Triton 3.2 3.8
+transmissao|26|148.68|1GZVh3j|925391-MLB81599552485_122024|Óleo e filtro do câmbio|Filtro Do Câmbio Automatico L200 Triton 3.2 2012 2013
+transmissao|27|504.99|1nboV2T|933468-MLB78370168224_082024|Óleo e filtro do câmbio|Filtro Óleo Câmbio Automático L200 Triton Pajero Full Dakar
+transmissao|28|138.9|2Nk36Yf|937293-MLB90567241765_082025|Óleo e filtro do câmbio|Filtro Câmb Autom. Para L200 Triton 3.2 2008
+transmissao|29|145.57|231UADm|788677-MLB89969085147_082025|Óleo e filtro do câmbio|Filtro Óleo Câmbio L200 Triton 3.2 16v 2012 2013 2014 2015
+transmissao|30|656.09|1egYZwY|716112-MLB117494418699_092026|Óleo e filtro do câmbio|Filtro Óleo Câmbio Automático Mitsubishi L200 Triton Pajero
+transmissao|31|138.9|1ahRXKP|942033-MLB85050623026_052025|Óleo e filtro do câmbio|Filtro Câmb Autom. Para L200 Triton 3.2 2009
+freios|1|99.93|14pz8jC|634397-MLB78491287700_082024|Pastilha de freio|Pastilha De Freio L200 Triton 3.2 Hpe 11 2012 2013 2014 2015
+freios|2|219.27|2SaEXmX|752473-MLB89569992282_082025|Pastilha de freio|Pastilha Freio Dianteira Cerâmica L200 Triton 2008 A 2020
+freios|3|330.75|31BHdUD|758775-MLB82638913113_022025|Pastilha de freio|Kit Pastilha Lona De Freio L200 Triton 2017 2018 2019 A 2023
+freios|4|134.99|28uiBsp|627487-MLB79838642546_102024|Pastilha de freio|Pastilha Freio Dianteira Bosch L200 Triton Diesel 2007-2020
+freios|5|140.94|2Lc8hcb|757224-MLB48896925723_012022|Pastilha de freio|Pastilha De Freio L200 Triton 2.4 Sport 2016 2017 2018 2019
+freios|6|228.8|1QFv3TV|737905-MLB118599843429_102026|Pastilha de freio|Pastilha Freio Dianteira Cerâmica L200 Triton 2008 A 2020
+freios|7|383.63|2ACQn9m|752572-MLB90075933371_082025|Pastilha de freio|Pastilha Freio Dianteira L200 Triton Cerâmica 2021-2025
+freios|8|768.55|2NMqFqM|678457-MLB118302025689_092026|Disco de freio|Disco Fremax + Pastilha Bosch Diant L200 Triton 2012 2013
+freios|9|420.37|1ET5V15|681801-MLB112162325712_062026|Disco de freio|Par De Disco De Freios Dianteiros Para L200 3.2 2009 A 2026
+freios|10|623|17LtAyX|873250-MLA104808735932_012026|Disco de freio|Par Disco Freio Dianteiro L200 Triton 2009 Original Fremax
+freios|11|608|1meSEGf|953542-MLA105389299641_012026|Disco de freio|Par Disco Freio Dianteiro L200 Triton 2012 Original Fremax
+freios|12|450.91|2qQXyAL|636834-MLB90738264412_082025|Disco de freio|Par Disco Freio L200 Triton 2008 A 2015 Dianteiro Ventilado
+freios|13|807.49|1KxJ6p8|816830-MLB118943327383_102026|Disco de freio|Disco Fremax + Pastilha Bosch Diant L200 Triton 2016 2017
+freios|14|1983|1UCQJ8r|948667-MLB118944536479_102026|Disco de freio|Kit Disco Pastilha + Tambor Sapata Triton 2010 Hipper Frasle
+freios|15|833.43|2cw3fE2|658398-MLB115898215492_092026|Disco de freio|Kit Disco Pastilha Freio Dianteiro L200 Triton Pajero Dakar
+freios|16|319.9|24WhXUE|724295-MLB47451188776_092021|Lona e tambor traseiro|Sapata Lona De Freio L200 Triton Hpe 2009 2010 2011 2012
+freios|17|297.6|183umQx|981887-MLB112146408433_052026|Lona e tambor traseiro|Jogo Sapata Freio Traseiro Nova S10 L200 Triton 2012 Á 2026
+freios|18|221.03|2F2RcQe|667588-MLB82347495200_022025|Lona e tambor traseiro|Sapata Lona De Freio L200 Triton 2008 A 2013 2014 2015 2016
+freios|19|214.41|2a3fRfL|618099-MLB82347672850_022025|Lona e tambor traseiro|Sapata Lona Freio L200 Triton 2017 2018 2019 2020 2021 22 23
+freios|20|294.81|1FhY5zT|767080-MLB111580051524_062026|Lona e tambor traseiro|Kit Sapata Lona Freio L200 Triton Gl Glx Gls 2008 A 2019
+freios|21|199.79|2sSUuXY|667588-MLB82347495200_022025|Lona e tambor traseiro|Sapata Lona De Freio L200 Triton 2008 2009 2010 2011 A 2016
+freios|22|123.75|2bTTQMh|844577-MLB117249077570_102026|Sensor ABS|Sensor Freio Abs Traseiro L200 Triton 2.4 2016 A 2024
+freios|23|104.9|2qRtyoP|627424-MLB99370503229_112025|Sensor ABS|Sensor Abs Dianteiro Esquerdo L200 Triton 2007 A 2011
+freios|24|127.3|2U63xuh|950639-MLB79742730878_102024|Sensor ABS|Sensor Freio Abs Dianteiro L200 Triton 2.4 2016 A 2024
+freios|25|366.7|1SfEufM|699325-MLB121137042745_112026|Sensor ABS|Kit 4 Sensores Abs L200 Triton Dianteiro Traseiro Ld Dto Esq
+freios|26|90|2mL93iL|623733-MLB112262064094_062026|Sensor ABS|Sensor Abs Dianteiro Esquerdo L200 Triton Dakar 2012 À 2015
+freios|27|89.2|1VrmuwF|879453-MLB122568313543_112026|Sensor ABS|Sensor Abs Traseiro Direito L200 Triton Pajero Dakar 3.2
+freios|28|169.1|1RsBSKa|781326-MLB78247748026_082024|Sensor ABS|Sensor Abs Traseiro Direito L200 Triton Dakar 2008 2009 2010
+freios|29|149|1zvY6qE|718142-MLB118717445781_102026|Sensor ABS|Sensor Abs L200 Triton 3.2 Diesel 07 À 11 Dianteiro Direito
+suspensao|1|189|1TVkfT5|699557-MLB71415632965_082023|Amortecedor dianteiro|Par Amortecedor Dianteiro Mitsubishi L200 Triton (2007/2020)
+suspensao|2|1612|1pSADHY|796027-MLB83907376920_042025|Amortecedor dianteiro|4 Amortecedores Dianteiro Traseiro Original Kyb L200 Triton
+suspensao|3|759.04|2ePnhnn|983706-MLB114811522129_072026|Amortecedor dianteiro|Par Amortecedor Dianteiro L200 Triton 2007 2008 2009 2010
+suspensao|4|1357|1YXYGoX|627925-MLB119448842319_102026|Amortecedor dianteiro|Kit 4 Amortecedor Dianteiro Traseiro L200 Triton Suspensao Sds 2013 2014 2015 2016 Turbogas Cofap Gl13377 Gb48508
+suspensao|5|1991|2GXLK8J|720549-MLB71433146039_082023|Amortecedor dianteiro|Kit 4 Amortecedores L200 Triton Sds Original Kayaba + Coxim
+suspensao|6|654.9|1CMuWVe|722125-MLB121298534611_112026|Amortecedor dianteiro|Par Amortecedor Dianteiro L200 Triton 2007 A 2012 Gl13110
+suspensao|7|692.29|2o6Bw7w|987317-MLB109303548816_042026|Amortecedor dianteiro|Par Amortecedor Dianteiro L200 Triton 2013 Com Sds Cofap
+suspensao|8|240|1cnmpLJ|861450-MLB47038781072_082021|Amortecedor dianteiro|Prolongador Amortecedor Traseiro (par) Triton
+suspensao|9|283.36|2P5X8dZ|910749-MLB79273500116_092024|Amortecedor traseiro|Par Amortecedor Traseiro L200 Triton Original Kayaba
+suspensao|10|240|1Veo3PT|920811-MLB78395606953_082024|Amortecedor traseiro|Prolongador Amortecedor Traseiro (par) L200 Triton
+suspensao|11|283.36|2uBMYbW|981011-MLB107655824577_022026|Amortecedor traseiro|Par Amortecedor Traseiro L200 Triton Original Kayaba Kyb
+suspensao|12|39.15|2QjSD46|616469-MLB118296016736_102026|Amortecedor traseiro|Kit Buchas Borrachas Amortecedores Traseiro L200 Triton
+suspensao|13|414.9|1nHzLgw|957783-MLB115944615163_082026|Amortecedor traseiro|Par 2 Amortecedor Traseiro Nakata L200 Triton 2013 A 2025
+suspensao|14|465|2eiHoTc|865461-MLB118857518957_102026|Amortecedor traseiro|Par Amortecedor Traseiro Cofap L200 Triton 2013 Até 2016
+suspensao|15|544|1wswRMw|931617-MLB43423803465_092020|Amortecedor traseiro|Par Amortecedor Traseiro L200 Triton 2007 / 2016 Cofap Novo
+suspensao|16|682|1MYmiKE|728191-MLB81052040413_112024|Amortecedor traseiro|Par Amortecedor Traseiro L200 Triton Com Sds Original Cofap
+suspensao|17|1799|2FEhsJu|619943-MLB121072687484_122026|Bandeja|Bandeja Suspensão Superior Mitsubishi L200 Triton Para Lift
+suspensao|18|1596|2Fzs3DK|752019-MLB79104377746_092024|Bandeja|Bandeja Inferior + Superior L200 3.2 Triton 07/15 (4 Peças)
+suspensao|19|284.05|2DRz5HG|911269-MLB79542539727_092024|Bandeja|Bandeja Superior Direita L200 Triton 2.4 2016/2023
+suspensao|20|438.95|18ZP7Go|841152-MLB113976485409_062026|Bandeja|Par Bandeja Dianteira Sup Mitsubishi L200 Triton 2008 A 2016
+suspensao|21|135.57|2tnkJPD|720217-MLB75156438461_032024|Pivô|L200 Triton Kit Par Prolongador De Pivô
+suspensao|22|801.04|1HvB5ut|776905-MLB121213453927_112026|Pivô|Pivôs Ponteiras Buchas Bieletas Axial L200 Triton 2008 A 16
+suspensao|23|547|2cH45eM|803185-MLB77279367115_062024|Pivô|Pivô Bandeja Alongado Lift Mitsubishi Triton L200 2015 -2025
+suspensao|24|265|1yYnXQA|810066-MLB117910268999_092026|Pivô|Pivô Superior Inferior Viemar L200 Triton Pajero Dakar Full
+suspensao|25|639.21|1t3jvoA|760470-MLB109618695572_042026|Pivô|Kit 4 Pivôs 2 Superiores 2 Inferiores L200 Triton Trw
+suspensao|26|1042|2BT7EaA|838184-MLB47026076357_082021|Pivô|Kit Pivô Terminal Bucha Axial Coifa L200 Triton Pajero Dakar
+suspensao|27|380|2uehKwv|652575-MLA80685179573_112024|Pivô|Kit 4 Pivos Superior E Inferior L200 Triton 2008 Até 2016
+suspensao|28|23.21|16Me9pM|820323-MLB117319882802_102026|Bucha da bandeja|Kit 4 Buchas Amortecedor Traseiro S10 2012 L200 Triton 2007
+suspensao|29|76.8|2B2vFSg|666984-MLB77967188814_082024|Bucha da bandeja|Kit Bucha Reparo Amortecedor Dianteiro L-200 Triton
+suspensao|30|62|2UDUmDd|666356-MLB77355729792_072024|Bucha da bandeja|2 Bucha Inferior Amortecedor Dianteiro Pajero Dakar Triton
+suspensao|31|264|1qpWXUU|785925-MLB110299077496_052026|Bucha da bandeja|Bucha Barra Estabilizadora + Bieleta Cofap L200 Triton 07a16
+suspensao|32|123.96|1cs77sW|827239-MLB83092727136_032025|Bucha da bandeja|Kit Bucha Mola Traseira Mitsubishi L-200 Triton - Pu
+suspensao|33|834.59|2cTzQHQ|724938-MLB105568766203_012026|Bucha da bandeja|Bucha Barra E Balança Pivôs Bieleta Diant L200 Triton 08 16
+suspensao|34|155.33|1dqryZT|918724-MLB83942202518_042025|Terminal de direção|Terminal Direção Lado Esquerdo L200 Triton Pajero Full Dakar
+suspensao|35|186.66|2Nu2MRs|913496-MLB120231852475_102026|Terminal de direção|Par Terminal Direcao L200 Triton 2013 2014 2015 2016 2017 18
+suspensao|36|299.21|2ZMDKah|658033-MLB119955184641_102026|Terminal de direção|Par Terminal Direção L200 Triton Pajero Full Viemar
+suspensao|37|397.41|2LMCpGt|901727-MLB52214019056_102022|Terminal de direção|Kit 2 Terminal Barra Direção Pajero Full, Dakar, L200 Triton
+suspensao|38|1399|2h2jtmM|627545-MLB48983346305_012022|Feixe de mola e jumelo|Kit Lift 2pol Completo Pickup Comfort Mitsubishi L200 Triton
+suspensao|39|690|1REikrd|922528-MLB78309329038_082024|Feixe de mola e jumelo|Pickup Comfort Jumelo De Conforto Mitsubishi Triton Até 2018
+suspensao|40|690|1PiVzyW|701738-MLB69762720971_062023|Feixe de mola e jumelo|Pickup Comfort Jumelo De Conforto Mitsubishi L200 Triton
+suspensao|41|695|16Q4FGF|634472-MLB70819986378_082023|Feixe de mola e jumelo|Pickup Comfort Jumelo De Conforto Mitsubishi All New Triton
+suspensao|42|1399|13zDKUa|603448-MLB51602818555_092022|Feixe de mola e jumelo|Kit Lift Completo Pickup Comfort Mitsubishi All New Triton
+suspensao|43|1450|2WfGapR|630787-MLB48983346189_012022|Feixe de mola e jumelo|Kit Lift Completo Pickup Comfort Mitsubishi Triton L200
+suspensao|44|695|17NG4B2|694545-MLB53550933784_012023|Feixe de mola e jumelo|Pickup Comfort Jumelo De Conforto Mitsubishi L200 Triton
+suspensao|45|126.62|1QuKHFL|822839-MLB121011872986_112026|Bieleta|Par Bieleta Dianteira L200 Triton 3.2 2008/2018
+suspensao|46|211.85|2fXN62o|742585-MLB85892937167_062025|Bieleta|Par Bieleta Dianteira Axios L200 Triton 2018 2019 2020 2021
+suspensao|47|131.99|1DBg15x|907946-MLB105560995345_012026|Bieleta|Par Bieletas Dianteiras L200 Triton 2007 A 2017
+suspensao|48|153.54|1Musz59|950731-MLB89395972031_082025|Bieleta|Kit Bieleta Bucha Barra Dianteira L200 Triton 2018/... 30mm
+suspensao|49|153.5|1Jw32PY|725888-MLA121013747721_112026|Bieleta|Par Bieleta Estabilizadora L200 Triton 2008 2009 2010 A 2016
+suspensao|50|151.79|19p9JvU|782782-MLB85571334910_062025|Bieleta|Par Bieleta Estabilizadora L200 Triton 2007 A 2016 Cofap
+carroceria|1|499|2gCr7mZ|984609-MLB69285650496_052023|Farol|Par Farol Dianteiro L200 Triton 2009 2010 2011 2012 Âmbar
+carroceria|2|685.69|2HwR2LD|806004-MLB92694235129_092025|Farol|Par Farol L200 Triton 07 08 2009 2010 2011 12 Pisca Cristal
+carroceria|3|409|16Z4bqa|701440-MLB76380693722_052024|Farol|Farol Mitsubishi L200 Triton 2008 2009 2010 2011 A 2017 Novo
+carroceria|4|615.49|32ccZXt|628760-MLB92443481426_092025|Farol|Par Farol L200 Triton Pisca Cristal 2007 A 2012
+carroceria|5|719|13K1aDB|982148-MLB110695507530_052026|Farol|Par Farol Mitsubishi L200 Triton 2008 09 10 11 12 13 A 2017
+carroceria|6|253.99|1LSiVpE|964275-MLB110130319424_042026|Lanterna traseira|Par Lanterna L200 Triton 07 08 09 10 11 2012 13 2014 15 Fume
+carroceria|7|261.56|16Fem6z|886004-MLB111048730183_042026|Lanterna traseira|Par Lanterna L200 Triton 07 08 2009 10 2011 2012 2013 14 15
+carroceria|8|459.68|1tjF2DP|649452-MLB117844377755_092026|Lanterna traseira|Lanterna Traseira L200 Triton 2017 A 2025
+carroceria|9|132.59|1WrwaCu|822398-MLB109788638259_032026|Lanterna traseira|Lanterna Traseira L200 Triton 2011 2012 2013 2014 2015 2016
+carroceria|10|107.99|1EkbhL1|990740-MLB91648417659_092025|Lanterna traseira|Lanterna Traseira L200 Triton 2006 A 2016 Tricolor
+carroceria|11|79|145cUfs|927360-MLB117864993639_092026|Lanterna traseira|Lanterna Traseira L200 Triton 2011 2012 2013 2014 2015 2016
+carroceria|12|290.31|16WCtg1|674999-MLB118907752427_102026|Lanterna traseira|Lanterna Traseira L200 Triton L200 2017 2019 2020 2021 2022
+carroceria|13|489|2mj5vHH|661215-MLB113352088160_072026|Retrovisor|Retrovisor L200 Triton 2017 2018 2019 2020 Eletrico S/ Pisca
+carroceria|14|799|2RHaGmx|728689-MLB114051303765_072026|Retrovisor|Par Retrovisor Mitsubishi L200 Triton 2009 A 2017 Cromado
+carroceria|15|527.79|2PVPvUG|600477-MLB70713513734_072023|Retrovisor|Retrovisor L200 Triton 2007 À 2016 Elétrico Sem Pisca Preto
+carroceria|16|1484|2VhCzBS|644382-MLB54247613544_032023|Retrovisor|Par Retrovisor L200 Triton 15 16 17 18 Eletric Cromado Pisca
+carroceria|17|425.36|2jVypmc|851737-MLB91350446050_092025|Retrovisor|Retrovisor L200 Triton 2008 09 10 11 2012 Cromado Esquerdo
+carroceria|18|189|17wLLaC|979911-MLB111899005093_052026|Para-choque e grade|Grade Inferior Parachoque Dianteiro Triton L200 2012 A 2015
+carroceria|19|246.99|2sELvAG|769642-MLB97398948360_112025|Para-choque e grade|Grade Dianteira L200 Triton 07 08 09 10 11 12 Cromada-preto
+carroceria|20|379.9|2XaB36z|995601-MLB41241130937_032020|Para-choque e grade|Grade L200 Triton Hls 2012 2013 2014 2015 2016 Friso Cromado
+carroceria|21|188.9|2wd5CYh|676467-MLB46678843453_072021|Para-choque e grade|Grade Central Do Parachoque L200 Triton 2011 2012
+carroceria|22|669.27|2TpSCvC|908260-MLB106199474479_012026|Para-choque e grade|Grade Superior Parachoque Pajero L200 Triton 2015 Dianteiro
+carroceria|23|68.04|1r5XXA4|766736-MLB89483131017_082025|Para-choque e grade|Grade Moldura Milha L200 Triton 2016 2017 2018 2019 2020 Fpi
+carroceria|24|147.47|1NFwNQR|665720-MLB97462868677_112025|Maçaneta|Maçaneta Cromada Tampa Traseira P/ L200 Triton 2017 A 2022
+carroceria|25|64.54|25MqWe4|606912-MLB89540926519_082025|Maçaneta|Peça Maçaneta Dianteira Externa L200 Triton 2015 2016 2017
+carroceria|26|135.7|33SHQDq|874162-MLB114307409455_072026|Maçaneta|Maçaneta Da Tampa Traseira L200 Triton Cromada 2017 Á 2021
+carroceria|27|144.23|2yLtB1Q|646618-MLB48709699517_122021|Maçaneta|Maçaneta Externa L200 Triton C Furo 2008 09 10 11 12 13 14..
+carroceria|28|89|28Hy2vn|615679-MLB74700692605_022024|Maçaneta|Acabamento Maçaneta Porta Motorista L200 Triton 2008 À 2016
+carroceria|29|136.3|1ot2Zzh|604228-MLB118871091477_102026|Maçaneta|Maçaneta Cromada Para L200 Triton 2017/2022 Tampa Traseira
+carroceria|30|44.56|1aDsZUX|918695-MLB89260335104_082025|Maçaneta|Ponta Maçaneta Externa Dianteira L200 Triton 2010 2011 2012
+carroceria|31|152.99|1h9NZd9|833476-MLB82098074843_012025|Maçaneta|Puxador Externo Dianteiro Esquerdo L200 Triton 2007 A 2018
+carroceria|32|74.82|2SYepKi|700842-MLB89069490845_072025|Palheta do limpador|Palheta Parabrisa Original Bosch L200 Triton 2008 A 2017
+carroceria|33|22.9|2m1djfR|621776-MLB101165671196_122025|Palheta do limpador|Par Palhetas L200 Triton 2008 A 2025 Limpadores De Parabrisa
+carroceria|34|71.07|24u8THZ|750469-MLB75870361899_042024|Palheta do limpador|Palheta Parabrisa Limpador Bosch L200 Triton 2008 A 2017
+acessorios|1|612.64|1e8rxLq|744914-MLB91446145823_092025|Capota marítima|Capota Marítima Flash Cover Original L200 Triton Glx Hpe Caçamba Curvada Cabine Dupla 2009 2010 2011 2012 2013 2014 2015 2016 2017 Acessório Camionete Premium Completa Cobertura Lona Estrutura Duravel
+acessorios|2|791.8|2PgTJHt|673162-MLB93855636048_102025|Capota marítima|Capota Maritima L200 Triton Xb E Gls 2012 A 2016 Flash Cover
+acessorios|3|894.67|2jucvJL|720010-MLB76458254299_052024|Capota marítima|Capota Maritima L200 Triton 2014 2015 2016 Caçamba Curva
+acessorios|4|894.67|2Bw1Mfh|720010-MLB76458254299_052024|Capota marítima|Capota Maritima L200 Triton 2011 2012 2013 Caçamba Curva
+acessorios|5|894.67|2vr5q2k|720010-MLB76458254299_052024|Capota marítima|Capota Maritima L200 Triton 2008 2009 2010 Caçamba Curva
+acessorios|6|553.8|1MV9K51|764825-MLB90803883178_082025|Capota marítima|Capota Marítima Pick-up Mitsubishi L200 Triton Cabine Dupla Glx Hpe 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 Trava Trek Lona Marítima Estrutura Em Alumínio Capotas Paraná Mais Segurança Preta
+acessorios|7|587.99|2KhyNRs|838899-MLB90804448560_082025|Capota marítima|Capota Lona Maritima L200 Triton 2010 2011 2012 2013 Hpe Pre Preta
+acessorios|8|553.8|2o9Dk3b|830693-MLB90804180750_082025|Capota marítima|Capota Lona Marítima Mitsubishi L200 Triton Cabine Dupla Glx Hpe 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017... Preta
+acessorios|9|218|2JEsc56|789324-MLB113153155751_062026|Protetor de caçamba|Puxe Empurre Tapete Protetor De Caçamba Picape Triton L200
+acessorios|10|375.75|2nn4eqb|686632-MLB122174078029_112026|Protetor de caçamba|Tapete Caçamba Borracha Puxa Facil L200 All New Triton 2027
+acessorios|11|232.19|2q7ga5Y|767104-MLB93909791672_102025|Protetor de caçamba|Tapete Borracha Protetor De Caçamba L200 Triton 2022 A 2025
+acessorios|12|139.25|1LfmQki|861453-MLB52906330567_122022|Protetor de caçamba|Protetor Borda Traseira Caçamba L200 Triton Hpe 2014 2015
+acessorios|13|233.26|2V4dJ6A|667487-MLB93182804611_092025|Protetor de caçamba|Kit Protetor Borda Caçamba 3 L200 Triton 2012 A 2016 Glx Gls
+acessorios|14|67.09|1U9A5Ub|644168-MLB104315804275_012026|Protetor de caçamba|Protetor De Borda L200 Triton 2014 2015 Tampa Caçamba Curva
+acessorios|15|127.98|1WLFh7Q|929724-MLB111351944291_052026|Protetor de caçamba|Protetor De Borda Tampa Da Caçamba L200 Triton 2017 A 2024
+acessorios|16|218|31RgNEz|917509-MLB99668180028_122025|Protetor de caçamba|Protetor Borda Caçamba 3 Pçs L200 Triton 2008 A 2016 Hpe Hls
+acessorios|17|859|1C9oArJ|631508-MLB120597164540_112026|Santo antônio|Santo Antônio L200 New Triton 2026 Preto Slim
+acessorios|18|702.9|2s8A9Q5|918317-MLB81995272969_012025|Santo antônio|Santo Antonio L200 Triton Preto 2021 2022 2023 2024 Premium
+acessorios|19|719.9|1QvZrb1|769474-MLB81996019153_012025|Santo antônio|Santo Antonio L200 Triton Preto 2021 2022 2023 2024 2025 Max
+acessorios|20|729|1ZeHtjd|886514-MLB92355926437_092025|Santo antônio|Santo Antônio L200 Triton 2017 Até 2024 Max Preto
+acessorios|21|719.9|2YCbyvp|848593-MLB106585090785_022026|Santo antônio|Santo Antônio L200 Triton 2025 Ate 2026 Max Preto
+acessorios|22|712.4|343xyKv|630585-MLB91929649208_092025|Santo antônio|Santo Antonio L200 Triton Preto 2021 2022 2023 2024 Max
+acessorios|23|719|2uvf9G7|942892-MLB92358543865_092025|Santo antônio|Santo Antônio L200 Triton 2020 2021 2022 2023 2024 Max Preto
+acessorios|24|1549|2VF8J7J|796217-MLB106259310001_012026|Santo antônio|Santo Antonio L200 Triton 2023 2024 2025 Trail Aço Carbono
+acessorios|25|696.85|1jCE5XW|698609-MLB120310655921_102026|Estribo|Estribo Americano Ferro Force L200 Triton 2008 Até 2024
+acessorios|26|841.05|16n4zYs|801031-MLB76786126996_062024|Estribo|Par Estribo Axk Ferro Bully L200 Triton Glx 2011 2012 2013
+acessorios|27|639.97|26kbG2M|659295-MLB113877909155_062026|Estribo|Estribo L200 Triton Aluminio Cabine Dupla Preto
+acessorios|28|736.05|11DLT1d|860179-MLB83310185983_032025|Estribo|Par De Estribo L200 Triton Gl Prime Preto 2023
+acessorios|29|841.05|1az1usf|801031-MLB76786126996_062024|Estribo|Par Estribo Axk Ferro Bully L200 Triton Hpe 2014 2015 2016
+acessorios|30|1049|328ManX|797890-MLB122374194899_112026|Estribo|Estribo L200 New Triton 2026 Oblongo Cromado
+acessorios|31|679|1GPYHxS|768345-MLB121020082966_112026|Estribo|Estribo Lateral Direito Mitsubishi L200 Triton 2012
+acessorios|32|999|1Dq4ks5|683778-MLB122377858181_112026|Estribo|Estribo L200 Triton Cd 2008 A 2016 Anodizado Alumínio
+acessorios|33|76|14n87aN|769627-MLB78595481655_082024|Tapete|Jogo De Tapete Mitsubishi L200 Triton 2008 Á 2020 Borracha
+acessorios|34|129.88|2dYaYDh|953218-MLB117475350461_092026|Tapete|Jogo Tapete Borracha Pvc L200 Triton 2008 A 2022 Logo 5 Peça
+acessorios|35|120.61|31F3vr2|733867-MLB108249774647_032026|Tapete|Jogo Tapetes Para L200 Triton 2012 A 2025 Borracha Premium
+acessorios|36|342|2fUSLQV|910367-MLB108644122182_032026|Tapete|Tapete Mitsubishi L200 Triton 2015 2016 2017 2018 2019 2021
+acessorios|37|342|22UMsRk|958502-MLB108644050166_032026|Tapete|Tapete Forro Assoalho Verniz Vinil Preto Fosco L 200 Triton
+acessorios|38|118.8|1LWo4zk|787795-MLB112159275570_062026|Tapete|Kit Tapete Borracha Pvc 3 Peças L200 Triton 2020 A 2024
+acessorios|39|109.8|1himWf1|636207-MLB110646746414_052026|Tapete|Jogo Tapete Automotivo Borracha Pvc L200 Triton 2011 A 2018
+acessorios|40|158|2ek1SuP|906066-MLB83871650620_042025|Tapete|Tapete Borracha Inteiriço L200 Triton 2011 2012 2013 2014
+acessorios|41|1569|1mD1w7c|687741-MLB72744022660_112023|Engate de reboque|Reboque Completo Removivel Mitsubishi L200 Triton 17 A 2023
+acessorios|42|621.52|17WvTWQ|843759-MLB71570894489_092023|Engate de reboque|Engate Rabicho Removivel L200 Triton 2017 A 2022 1500kg
+acessorios|43|579|2w8kYmA|856560-MLB80431549561_112024|Engate de reboque|Engate Reforçado Removivel L200 Triton 2017 Ate 2024 1500kg
+acessorios|44|667.51|21dsSKV|693020-MLB118878192089_102026|Engate de reboque|Engate Reboque L200 Triton - 2008 A 2016
+acessorios|45|619.24|1Vau2Zi|606215-MLB107582582663_022026|Engate de reboque|Engate Reboque Removível L200 Triton Gls Hpe Hpe-s 2023 2024
+acessorios|46|1279|12kZfCB|716383-MLB117310207250_102026|Engate de reboque|Engate De Reboque L200 Triton 2017 A 2021 Removível 3500kg
+acessorios|47|839.9|1y7n96b|859997-MLB85607847341_062025|Engate de reboque|Engate Removível L200 Triton 2017 A 2023 Reboque 1500kg
+acessorios|48|889.49|2poPYQR|777013-MLB78708215733_082024|Engate de reboque|Engate Reboque L200 Triton 2010 2011 Removivel1500 Kg
+acessorios|49|510|2T74ZFf|690411-MLB122097062149_112026|Snorkel|Snorkel L200 Triton Hpe, Dakar, Gl,gls E Glx 07/16
+acessorios|50|414.68|2ykABGz|686474-MLB105317016176_012026|Snorkel|Snorkel L200 Triton Hpe 2008 Até 2016
+acessorios|51|566|1GerEu2|945752-MLB95154731962_102025|Snorkel|Snorkel L200 Triton Com Kit Instalação 2008 A 2017
+acessorios|52|879.9|2Xoa7yE|678206-MLB77958059453_072024|Snorkel|Snorkel L200 Triton 2008 2009 2010 2011 2012 2013 2014 2015
+acessorios|53|449|2XdJvnS|974539-MLB92508816336_092025|Snorkel|Snorkel L200 Triton 2008 A 2015
+acessorios|54|539.29|1zynBwC|909948-MLB94226416371_102025|Snorkel|Snorkel Completo L200 Triton 2017 2018 2019 2020
+acessorios|55|899.95|2C5yZDv|718935-MLB76320390433_052024|Snorkel|Snorkel Mitsubishi L200 Triton 2017 - 2021 Polimero Injetado
+acessorios|56|725|28HAWz9|638945-MLB95155080096_102025|Snorkel|Snorkel L200 Triton 2008 A 2017 Fibra
+acessorios|57|139.9|2fwcQdr|697984-MLB54974756074_042023|Capa de banco|Capa Banco Couro Tapete 5 Peças + 2 Brindes L200 Triton
+acessorios|58|139.99|1JcW14N|772331-MLB86235549361_062025|Capa de banco|Capa Banco Carro 100% Couro L200 Triton Pajero Asx Mirage
+acessorios|59|99.99|2X4GSa2|627636-MLB114532922250_082026|Capa de banco|Capa Banco Carro Couro Mitsubishi L200 Triton Pajero Asx Nf
+acessorios|60|118.37|2KUDDvm|747544-MLB54974750678_042023|Capa de banco|Capa Banco Couro Tapete 5 Peças + 2 Brindes L200 Triton
+acessorios|61|109.99|1LFXG37|935230-MLB117425023061_092026|Capa de banco|Capa De Banco Carro Couro L200 Triton Asx Pajero Outlander
+acessorios|62|119.99|1wSjAWX|618039-MLB117479252273_092026|Capa de banco|Capa Banco Carro Tecido Grosso L200 Triton Asx Mirage Pajero
+acessorios|63|195.5|2TU2KYH|849483-MLB31125309036_062019|Capa de banco|Capa Bancos Couro Importado Mitsubshi L200 Triton 2013
+acessorios|64|609|2fcatEN|873404-MLB116551842612_092026|Capa de banco|Capa De Banco Couro Específica Triton L200 2008 / 2015
